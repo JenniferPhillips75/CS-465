@@ -1,5 +1,6 @@
 
 const express = require('express');
+const db = require('./app_server/db');
 const path = require('path');
 const { engine } = require('express-handlebars');
 
@@ -22,6 +23,9 @@ app.use(express.static(path.join(__dirname, 'public')));
 // Register routes
 app.use('/', require('./app_server/routes/index'));
 app.use('/', require('./app_server/routes/trvl'));
+
+// Connect to MongoDB
+db.connect();
 
 // Start server
 const port = 3000;
