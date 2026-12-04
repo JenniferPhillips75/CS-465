@@ -1,0 +1,35 @@
+
+.card-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.edit-button,
+.delete-button {
+  display: inline-block;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 5px;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.edit-button {
+  background-color: #174a6e;
+}
+
+.edit-button:hover {
+  background-color: #0f3550;
+}
+
+.delete-button {
+  background-color: #b83232;
+}
+
+.delete-button:hover {
+  background-color: #8f2424;
+}

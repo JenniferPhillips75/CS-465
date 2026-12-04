@@ -1,0 +1,16 @@
+
+<div class="trip-card">
+  <h3>{{ trip.name }}</h3>
+
+  <p><strong>Trip Code:</strong> {{ trip.code }}</p>
+  <p><strong>Length:</strong> {{ trip.length }}</p>
+  <p><strong>Start Date:</strong> {{ trip.start | date:'MM/dd/yyyy' }}</p>
+  <p><strong>Resort:</strong> {{ trip.resort }}</p>
+  <p><strong>Price per Person:</strong> {{ trip.perPerson | currency }}</p>
+  <p><strong>Description:</strong> {{ trip.description }}</p>
+
+  <div class="card-actions">
+    <a [routerLink]="['/edit', trip.code]" class="edit-button">Edit</a>
+    <button type="button" class="delete-button" (click)="deleteTrip()">Delete</button>
+  </div>
+</div>
