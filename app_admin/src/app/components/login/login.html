@@ -1,0 +1,29 @@
+
+<div class="login-container">
+  <h1>Travlr Getaways Login</h1>
+
+  <form (ngSubmit)="login()">
+    <label for="email">Email</label>
+    <input
+      id="email"
+      type="email"
+      name="email"
+      [(ngModel)]="credentials.email"
+      required
+    >
+
+    <label for="password">Password</label>
+    <input
+      id="password"
+      type="password"
+      name="password"
+      [(ngModel)]="credentials.password"
+      required
+    >
+
+    <p class="error" *ngIf="errorMessage">{{ errorMessage }}</p>
+
+    <button type="submit">Login</button>
+    <a routerLink="/">Cancel</a>
+  </form>
+</div>

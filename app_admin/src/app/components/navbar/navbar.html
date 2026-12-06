@@ -1,0 +1,13 @@
+
+<nav class="navbar">
+  <a routerLink="/">Travlr Getaways Admin</a>
+
+  <div>
+    @if (authService.isLoggedIn()) {
+      <span>Welcome, {{ authService.getCurrentUser()?.name }}</span>
+      <button type="button" (click)="logout()">Logout</button>
+    } @else {
+      <a routerLink="/login">Login</a>
+    }
+  </div>
+</nav>
